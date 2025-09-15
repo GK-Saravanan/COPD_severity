@@ -1,0 +1,517 @@
+"ID Number
+",Age,Gender ,"BMI, kg/m2",Height/m,History of Heart Failure,Location,working place,mMRC,status of smoking,Pack History,Vaccination,Depression,Dependent,Temperature,Respiratory Rate,Heart Rate,Blood pressure,Oxygen Saturation,Sputum,FEV1,COPD GOLD
+1,47,Male,21<BMI<25,1.65,Non,Barcelona,1,0,3,0,Non,Non,Non,Low,13,Higher,Normal,0.97,Normal,80% or above,1
+2,60,Female,<21 kg/m2,1.78,Non,Barcelona,4,3,1,15,Non,Yes,Non,Normal,18,Higher,Stage1,0.95,Purulent,30–49%,3
+3,55,Female,30 ≥BMI <35 ,1.78,Yes,Barcelona,3,4,1,60,Non,Yes,Non,High,24,Normal,Crisis,0.89,Purulent,29% or less,4
+4,78,Male,25≥ BMI <30,1.98,Non,Barcelona,1,1,2,37,Non,Non,Non,Low,15,Higher,Normal,0.98,Normal,50–79%,2
+5,71,Male,30 ≥BMI <35,1.83,Yes,Barcelona,3,4,1,41,Yes,Non,Non,High,22,Lower,Crisis,0.88,Purulent,29% or less,4
+6,82,Female,≥35 kg/m2,1.61,Non,Barcelona,4,3,1,64,Yes,Non,Yes,High,20,Lower,Stage 2,0.94,Purulent,30–49%,3
+7,79,Male,21<BMI<25 ,1.72,Non,Barcelona,1,2,1,32,Yes,Non,Yes,Normal,18,Higher,Elevate,0.95,Normal,50–79%,2
+8,69,Female,21<BMI<25  ,1.76,Non,Barcelona,2,0,3,0,Non,Non,Non,Normal,13,Higher,Normal,0.96,Normal,80% or above,1
+9,45,Male,21<BMI<25 ,1.66,Yes,Barcelona,1,1,2,20,Non,Non,Non,Normal,15,Higher,Normal,0.97,Normal,50–79%,2
+10,88,Male,<21 kg/m2,1.86,Yes,Barcelona,2,3,1,54,Yes,Non,Yes,High,21,Lower,Stage 2,0.93,Purulent,30–49%,3
+11,62,Male,21<BMI<25,1.91,Non,Barcelona,2,1,1,27,Yes,Yes,Non,Normal,16,Normal,Normal,0.97,Normal,50–79%,1
+12,49,Male,21<BMI<25 ,1.65,Non,Barcelona,4,1,3,0,Non,Non,Non,Normal,17,Normal,Normal,0.96,Normal,80% or above,1
+13,91,Female,30 ≥BMI <35,1.72,Yes,Barcelona,4,3,3,0,Yes,Non,Yes,low,21,Lower,Crisis,0.92,Purulent,29% or less,3
+14,77,Female,30 ≥BMI <35,1.61,Non,Barcelona,3,4,1,18,Yes,Non,Non,Low,22,Higher,Crisis ,0.88,Purulent,30–49%,4
+15,57,Male,<21 kg/m2,1.73,Non,Barcelona,1,3,1,35,Non,Non,Non,High,20,Higher,Crisis,0.92,Purulent,30–49%,3
+16,52,Male ,21<BMI<25 ,1.8,Yes,Barcelona,2,4,1,39,Non,Non,Non,High,22,Higher,Crisis ,0.89,Purulent,29% or less,3
+17,78,Female,<21 kg/m2,1.67,Yes,Barcelona,4,0,1,27,Yes,Non,Non,normal,17,Normal,Normal,0.95,Normal,80% or above,1
+18,64,Male,21<BMI<25 ,1.88,Non,Barcelona,2,0,3,0,Non,Non,Non,Normal,16,Normal,Normal,0.95,Purulent,30–49%,1
+19,93,Female,30 ≥BMI <35,1.65,Non,Barcelona,4,2,2,40,Yes,Yes,Yes,Low,21,Higher,Stage1,0.95,Normal,30–49%,2
+20,97,Male ,30 ≥BMI <35,1.69,Non,Barcelona,4,1,2,56,Yes,Non,Yes,Low,19,Lower,Elevate,0.96,Normal,30–49%,1
+21,80,Male,21<BMI<25 ,1.71, Non,Barcelona,4,0,3,0,Yes,Non,Yes,Low,17,Normal,Elevate,0.97,Normal,30–49%,1
+22,61,Female,21<BMI<25 ,1.77,Non,Barcelona,2,0,3,0,Non,Non,Non,Normal,16,Normal,Normal,0.97,Normal,80% or above,1
+23,54,Female,<21 kg/m2,1.65,Non,Barcelona,3,2,3,0,Non,Yes,Non,High,19,Higher,Elevate,0.95,Purulent,50–79%,2
+24,47,Female,25≥ BMI <30,1.72,Yes,Barcelona,1,3,1,44,Non,Non,Non,High,19,Higher,Stage1,0.96,Normal,50–79%,2
+25,63,Male,25≥ BMI <30,1.9,Yes,Barcelona,1,4,1,37,Non,Non,Non,High,22,Higher,Crisis ,0.9,Purulent,29% or less,4
+26,57,Female,30 ≥BMI <35 ,1.69,Non,Barcelona,1,3,1,50,Non,Yes,Non,High,21,Higher,Stage1,0.95,Purulent,30–49%,4
+27,58,Male,25≥ BMI <30,1.73,Non,Barcelona,1,3,2,19,Non,Yes,Non,High,21,Higher,Stage1,0.94,Purulent,29% or less,3
+28,61,Male,<21 kg/m2,1.81,Non,Barcelona,4,0,3,0,Non,Non,Non,Normal,15,Normal,Normal,0.97,Normal,80% or above,1
+29,69,Female,21<BMI<25 ,1.6,Yes ,Barcelona,3,3,1,37,Yes,Non,Non,High ,20,Higher,Stage 2,0.93,Normal,30–49%,3
+30,56,Male,30 ≥BMI <35 ,1.66,Non,Barcelona,1,4,1,69,Non,Non,Non,High ,22,Higher,Crisis ,0.93,Purulent,29% or less,4
+31,68,Female,25≥ BMI <30,1.58,Yes,Barcelona,2,3,1,62,Non,Non,Non,High ,21,Higher,Stage2 ,0.94,Normal,30–49%,3
+32,47,Female,25≥ BMI <30,1.71,Non,Barcelona,4,0,3,0,Non,Non,Non,Normal,17,Normal,Normal,0.97,Normal,80% or above,1
+33,80,Male,30 ≥BMI <35 ,1.73,Non,Barcelona,3,3,1,46,Yes,Non,Yes,High ,22,Higher,Crisis ,0.91,Purulent,29% or less,3
+34,49,Female,21<BMI<25 ,1.79,Non,Barcelona,2,1,3,0,Non,Non,Non,Normal,18,Normal,Elevate,0.96,Normal,50–79%,1
+35,69,Male,≥35 kg/m2,1.87,Yes,Barcelona,3,4,1,57,Non,Yes,Non,High,22,Higher,Crisis ,0.89,Purulent,29% or less,4
+36,70,Male,<21 kg/m2,1.78,Non,Barcelona,3,1,2,61,Non,Non,Non,Lower,19,Higher,Elevate,0.95,Normal,50–79%,2
+37,55,Female,21<BMI<25 ,1.73,Non,Barcelona,3,2,3,0,Non,Yes,Non,Normal,17,Normal,Elevate,0.96,Normal,80% or above,2
+38,67,Male,25≥ BMI <30,1.86,Non,Barcelona,4,2,3,0,Non,Non,Non,Normal,18,Normal,Normal,0.97,Normal,80% or above,1
+39,82,Male,25≥ BMI <30,1.81,Yes,Barcelona,4,1,3,0,Yes,Non,Yes,Normal,18,Normal,Normal,0.96,Normal,80% or above,1
+40,89,Male,30 ≥BMI <35 ,1.68,Non,Barcelona,1,4,1,42,Yes,Non,Yes,High ,22,Lower,Crisis ,0.9,Normal,29% or less,3
+41,76,Female,<21 kg/m2,1.63,Yes,Barcelona,3,3,1,66,Yes,Non,Yes,High ,21,Higher,Stage2 ,0.93,Normal,30–49%,3
+42,85,Male,25≥ BMI <30,1.69,Non ,Barcelona,4,2,1,34,Yes,Yes,Yes,Low,19,Normal,Stage2 ,0.93,Normal,30–49%,2
+43,51,Male,25≥ BMI <30,1.75,Non,Barcelona,4,0,3,0,Non,Non,Non,Normal,17,Normal,Normal,0.98,Normal,80% or above,1
+44,72,Female,21<BMI<25 ,1.69,Non,Barcelona,4,2,3,0,Non,Yes,Non,Low,18,Normal,Elevate,0.96,Normal,80% or above,2
+45,95,Female,21<BMI<25 ,1.85,Yes,Barcelona,3,2,2,28,Yes,Non,Yes,Normal,17,Normal,Elevate,0.96,Normal,80% or above,2
+46,49,Male,25≥ BMI <30,1.56,Non,Barcelona,4,0,3,0,Non,Non,Non,Normal,16,Normal,Normal,0.98,Normal,80% or above,1
+47,87,Male,<21 kg/m2,1.7,Non,Barcelona,4,2,1,46,Yes,Non,Yes,Low ,19,Higher,Elevate,0.94,Purulent,30–49%,1
+48,66,Female,25≥ BMI <30,1.74,Non,Barcelona,2,1,2,30,Non,Non,Non,Normal,15,Normal,Normal,0.96,Normal,80% or above,2
+49,69,Female,30 ≥BMI <35 ,1.65,Non,Barcelona,1,3,1,50,Yes,Yes,Non,High ,21,Higher,Stage2 ,0.91,Normal,29% or less,3
+50,49,Male,21<BMI<25 ,1.87,Non,Barcelona,4,0,3,0,Non,Non,Non,Normal,15,Normal,Normal,0.98,Normal,80% or above,1
+51,55,Male,21<BMI<25 ,1.77,Yes,Barcelona,2,1,3,0,Non,Non,Non,Normal,17,Normal,Elevate,0.97,Normal,80% or above,2
+52,74,Male,30 ≥BMI <35 ,1.71,Yes,Barcelona,1,3,1,61,Non,Non,Non,High,21,Higher,Stage1,0.93,Purulent,30–49%,4
+53,64,Female,25≥ BMI <30,1.72,Non,Barcelona,3,0,3,0,Non,Non,Non,Normal,16,Normal,Normal,0.98,Normal,80% or above,1
+54,66,Female,≥35 kg/m2,1.64,Yes,Barcelona,3,4,1,60,Non,Non,Non,High ,23,Higher,Crisis ,0.89,Normal,29% or less,3
+55,72,Female,25≥ BMI <30,1.86,Non ,Barcelona,4,0,2,32,Non,Non,Non,Normal,18,Higher,Normal,0.96,Normal,80% or above,1
+56,45,Male,30 ≥BMI <35 ,1.76,Non,Barcelona,4,1,3,0,Non,Non,Non,Normal,15,Normal,Normal,0.98,Normal,80% or above,2
+57,57,Male,21<BMI<25 ,1.92,Non,Barcelona,4,2,3,0,Non,Yes,Non,High,18,Higher,Elevate,0.95,Normal,50–79%,2
+58,56,Male,25≥ BMI <30,1.69,Non,Barcelona,2,2,2,19,Non,Yes,Non,High,18,Higher,Stage1,0.94,Purulent,30–49%,1
+59,80,Male,<21 kg/m2,1.81,Non,Barcelona,3,0,3,0,Yes,Non,Non,Normal,16,Normal,Normal,0.96,Normal,80% or above,1
+60,66,Female,25≥ BMI <30,1.64,Non,Barcelona,2,0,3,0,Non,Non,Non,Normal,15,Normal,Normal,0.98,Normal,80% or above,2
+61,50,Female,≥35 kg/m2,1.7,Non,Barcelona,1,4,1,32,Non,Non,Non,High,22,Higher,Crisis  ,0.88,Normal,30–49%,4
+62,53,Male,25≥ BMI <30,1.88,Yes,Barcelona,4,1,3,0,Non,Non,Non,Normal,16,Normal,Normal,0.96,Normal,80% or above,1
+63,54,Female,21<BMI<25 ,1.78,Non,Barcelona,2,1,3,0,Non,Non,Non,Normal,15,Normal,Normal,0.98,Normal,80% or above,1
+64,71,Male,25≥ BMI <30,1.75,Non,Barcelona,4,2,3,0,Yes,Non,Non,Low,16,Normal,Elevate,0.96,Normal,50–79%,1
+65,62,Male,30 ≥BMI <35 ,1.74,Non,Barcelona,2,2,1,15,Non,Yes,Non,High,19,Higher,Elevate,0.95,Normal,50–79%,2
+66,56,Male,21<BMI<25 ,1.85,Yes,Barcelona,3,1,2,22,Non,Non,Yes,Normal,18,Higher,Elevate,0.95,Purlent,50–79%,2
+67,82,Male,25≥ BMI <30,1.69,Yes,Barcelona,1,4,1,55,Yes,Non,Yes,High,21,Higher,Crisis  ,0.9,Normal,29% or less,4
+68,86,Male,<21 kg/m2,1.73,Non,Barcelona,3,2,3,0,Yes,Non,Non,Low,13,Lower,Stage1,0.95,Normal,30–49%,1
+69,49,Female,25≥ BMI <30,1.87,Non,Barcelona,4,1,3,0,Non,Non,Non,Normal,16,Normal,Elevate,0.97,Normal,80% or above,1
+70,60,Male,21<BMI<25 ,1.98,Non,Barcelona,2,2,1,37,Non,Yes,Non,Normal,18,Higher,Elevate,0.95,Purlent,50–79%,1
+71,55,Male,21<BMI<25 ,1.68,Non,Barcelona,4,0,3,0,Non,Non,Non,Normal,16,Normal,Normal,0.96,Normal,80% or above,1
+72,69,Male,25≥ BMI <30,1.84,Non,Barcelona,3,2,1,21,Non,Yes,Non,High,18,Normal,Elevate,0.96,Normal,80% or above,2
+73,93,Male,21<BMI<25 ,1.57,Non,Barcelona,4,1,3,0,Yes,Non,Yes,Low,14,Normal,Elevate,0.97,Normal,50–79%,1
+74,76,Female,25≥ BMI <30,1.71,Non,Barcelona,1,3,1,63,Non,Yes,Non,High,21,Higher,Stage 2,0.93,Normal,30–49%,3
+75,64,Male,30 ≥BMI <35 ,1.79,Yes,Barcelona,3,4,1,43,Non,Non,Non,High,22,Higher,Crisis ,0.89,Purlent,29% or less,3
+76,79,Female,25≥ BMI <30,1.67,Non,Barcelona,4,0,2,12,Non,Non,Yes,Low,16,Normal,Elevate,0.96,Normal,50–79%,1
+77,89,Female,30 ≥BMI <35 ,1.66,Yes,Barcelona,3,4,1,57,Yes,Yes,Yes,High,23,Higher,Crisis  ,0.88,Purlent,29% or less,4
+78,91,Male,<21 kg/m2,1.79,Non,Barcelona,4,3,3,0,Yes,Yes,Yes,Low,12,Lower,Crisis ,0.91,Normal,30–49%,2
+79,74,Female,21<BMI<25 ,1.8,Non,Barcelona,2,1,3,0,Yes,Non,Yes,Normal,15,Lower,Stage1,0.94,Normal,30–49%,1
+80,98,Male,<21 kg/m2,1.74,Non,Barcelona,3,3,1,32,Yes,Non,Non,High,21,Higher,Crisis  ,0.92,Purlent,29% or less,3
+81,65,Male,21<BMI<25 ,1.89,Yes,Barcelona,4,2,3,0,Non,Non,Non,Normal,18,Normal,Stage 2,0.95,Normal,50–79%,2
+82,61,Female,25≥ BMI <30,1.81,Non,Barcelona,4,0,3,0,Non,Non,Non,Normal,16,Normal,Normal,0.96,Normal,80% or above,1
+83,74,Female,30 ≥BMI <35 ,1.68,Yes,Barcelona,1,4,2,41,Non,Non,Non,High,21,Higher,Crisis  ,0.9,Normal,29% or less,3
+84,73,Male,30 ≥BMI <35 ,1.72,Non,Barcelona,1,4,1,67,Non,Non,Non,High,22,Higher,Crisis  ,0.89,Purlent,29% or less,4
+85,55,Female,21<BMI<25 ,1.76,Non,Barcelona,2,0,3,0,Non,Non,Non,Normal,17,Lower,Normal,0.96,Normal,50–79%,1
+86,65,Female,25≥ BMI <30,1.87,Non,Barcelona,2,1,3,0,Non,Yes,Non,Normal,15,Normal,Normal,0.98,Purlent,80% or above,2
+87,45,Male,21<BMI<25 ,1.86,Non,Barcelona,2,1,3,0,Non,Non,Non,Normal,18,Normal,Normal,0.98,Normal,80% or above,2
+88,61,Male,30 ≥BMI <35 ,1.59,Yes,Barcelona,3,2,1,39,Non,Yes,Non,High,19,Lower,Stage1,0.95,Normal,50–79%,3
+89,49,Male,21<BMI<25 ,1.65,Non,Barcelona,4,2,1,26,Non,Yes,Non,Normal,15,Normal,Normal,0.97,Normal,80% or above,2
+90,72,Male,≥35 kg/m2,1.64,Non,Barcelona,3,4,1,49,Non,Non,Non,High,22,Higher,Crisis  ,0.88,Purlent,29% or less,4
+91,60,Female,21<BMI<25 ,1.84,Yes,Barcelona,4,0,3,0,Non,Non,Non,Normal,16,Lower,Normal,0.97,Normal,80% or above,1
+92,55,Male,25≥ BMI <30,1.69,Non ,Barcelona,4,0,3,0,Non,Non,Non,Normal,15,Normal,Normal,0.97,Normal,80% or above,1
+93,81,Female,21<BMI<25 ,1.68,Non ,Barcelona,4,0,3,0,Yes,Non,Yes,Normal,17,Normal,Normal,0.98,Normal,80% or above,1
+94,45,Female,25≥ BMI <30,1.84,Yes,Barcelona,2,1,3,0,Non,Non,Non,Normal,15,Lower,Elevate,0.96,Normal,80% or above,2
+95,58,Female,21<BMI<25 ,1.76,Yes,Barcelona,4,2,1,58,Non,Yes,Non,High,18,Higher,Stage2 ,0.94,Purlent,50–79%,2
+96,42,Male,25≥ BMI <30,1.87,Non,Barcelona,4,1,1,68,Non,Non,Non,Normal,14,Normal,Normal,0.97,Normal,80% or above,1
+97,84,Female,<21 kg/m2,1.67,Yes,Barcelona,3,3,1,38,Yes,Non,Yes,Low ,22,Higher,Crisis  ,0.89,Purlent,29% or less,3
+98,76,Male,21<BMI<25 ,1.77,Non,Barcelona,3,3,2,23,Yes,Yes,Non,High,21,Higher,Crisis ,0.91,Normal,30–49%,2
+99,66,male,25≥ BMI <30,1.62,Non,Barcelona,1,4,1,52,Non,Non,Non,High,22,Higher,Crisis  ,0.88,Purlent,29% or less,4
+100,57,Female,21<BMI<25 ,1.91,Non,Barcelona,3,2,1,29,Non,Non,Non,Normal,18,Lower,Elevate,0.95,Normal,50–79%,2
+101,47,Male,21<BMI<25 ,1.76,Non,Barcelona,4,1,3,0,Non,Non,Non,Normal,15,Normal,Normal,0.97,Normal,80% or above,1
+102,51,Female,25≥ BMI <30,1.72,Non,Barcelona,4,2,3,0,Non,Yes,Non,Normal,17,Normal,Elevate,0.96,Normal,80% or above,2
+103,72,Male,21<BMI<25 ,1.65,Non,Barcelona,3,2,3,0,Yes,Non,Non,Normal,15,Normal,Elevate,0.97,Normal,80% or above,2
+104,45,Female,25≥ BMI <30,1.81,Non,Barcelona,2,1,3,0,Non,Non,Non,Normal,14,Higher,Normal,0.98,Normal,80% or above,1
+105,69,Male,21<BMI<25 ,1.79,Non,Barcelona,2,2,1,19,Non,Yes,Non,High ,16,Normal,Elevate,0.97,Purlent,50–79%,2
+106,54,Male,≥35 kg/m2,1.75,Yes,Barcelona,1,4,1,56,Non,Non,Non,High,21,Higher,Crisis ,0.89,Normal,29% or less,4
+107,82,Female,<21 kg/m2,1.56,Non,Barcelona,4,2,3,0,Yes,Non,Yes,Normal,17,Normal,Normal,0.96,Normal,80% or above,1
+108,78,Female,21<BMI<25 ,1.68,Non,Barcelona,4,2,2,28,Yes,Yes,Non,Normal,14,Higher,Stage2 ,0.94,Purlent,50–79%,1
+109,90,Female,<21 kg/m2,1.77,Yes,Barcelona,1,4,1,44,Yes,Non,Yes,Low,22,Higher,Crisis,0.89,Purlent,29% or less,3
+110,55,Male,25≥ BMI <30,1.84,Non ,Barcelona,3,3,1,34,Non,Non,Non,Normal,20,Higher,Stage2 ,0.92,Normal,30–49%,3
+111,62,Male,21<BMI<25 ,1.82,Non,Barcelona,4,1,3,0,Non,Non,Non,Normal,15,Normal,Elevate,0.97,Normal,80% or above,1
+112,59,Female,21<BMI<25 ,1.69,Non,Barcelona,4,1,3,0,Non,Non,Non,Normal,17,Normal,Normal,0.96,Normal,80% or above,1
+113,70,Male,30 ≥BMI <35,1.74,Yes,Barcelona,2,1,3,0,Non,Non,Non,Normal,14,Normal,Elevate,0.97,Normal,80% or above,2
+114,61,Male,25≥ BMI <30,1.58,Non,Barcelona,3,2,2,35,Non,Yes,Non,High,19,Higher,Elevate,0.95,Purlent,50–79%,1
+115,84,Female,<21 kg/m2,1.74,Non,Barcelona,3,2,3,0,Yes,Non,Yes,Low,18,Higher,Stage1,0.95,Normal,50–79%,3
+116,45,Male,21<BMI<25 ,1.87,Non,Barcelona,2,1,1,42,Non,Yes,Non,Normal,15,Higher,Elevate,0.96,Purlent,50–79%,1
+117,61,Female,21<BMI<25 ,1.75,Non,Barcelona,4,1,1,29,Non,Yes,Non,Normal,15,Normal,Normal,0.97,Normal,80% or above,1
+118,87,Female,25≥ BMI <30,1.62,non,Barcelona,4,2,3,0,Yes,Non,Non,High,19,Higher,Stage1,0.94,Normal,50–79%,2
+119,73,Female,30 ≥BMI <35,1.89,Non,Barcelona,4,2,3,0,Yes,Non,Non,High,17,Higher,normal,0.95,Normal,50–79%,2
+120,81,Male,25≥ BMI <30,1.66,Non,Barcelona,4,1,3,0,Yes,Non,Non,Normal,14,Normal,Elevate,0.97,Normal,80% or above,1
+121,74,Male,≥35 kg/m2,1.81,Yes,Barcelona,1,2,3,0,Non,Non,Non,Normal,17,Higher,Elevate,0.96,Purlent,50–79%,4
+122,68,Female,21<BMI<25 ,1.69,Non,Barcelona,3,3,1,56,Non,Yes,Non,Higher,21,Higher,Stage2 ,0.9,Normal,29% or less,2
+123,65,Male,≥35 kg/m2,1.73,Yes,Barcelona,3,4,1,52,Non,Non,Non,Higher,21,Higher,Stage2,0.9,Purlent,30–49%,3
+124,52,Male,21<BMI<25 ,1.85,Non,Barcelona,2,2,3,0,Non,Non,Non,Normal,15,Normal,Elevate,0.95,Normal,50–79%,2
+125,41,Male,30 ≥BMI <35,1.86,Non,Barcelona,4,1,2,32,Non,Non,Non,Normal,14,Normal,Normal,0.97,Normal,80% or above,1
+126,72,Female,25≥ BMI <30,1.58,Non,Barcelona,4,2,3,0,Non,Non,Non,Higher,17,Higher,Elevate,0.95,normal,50–79%,1
+127,63,Male,21<BMI<25 ,1.63,Non,Barcelona,4,1,4,18,Non,Non,Non,Normal,14,Normal,Elevate,0.97,Normal,80% or above,1
+128,86,Female,<21 kg/m2,1.52,Non,Barcelona,1,3,3,0,Yes,Yes,Yes,Low,19,Higher,Stage1,0.93,Purlent,30–49%,3
+129,80,Female,25≥ BMI <30,1.59,Non,Barcelona,4,2,3,0,Yes,Yes,Non,High,16,Normal,Elevate,0.95,Normal,50–79%,1
+130,44,Male,21<BMI<25 ,1.79,Yes,Barcelona,2,0,3,0,Non,Yes,Non,Normal,15,Normal,Normal,0.98,Normal,80% or above,1
+131,89,Female,21<BMI<25 ,1.76,Yes,Barcelona,3,4,1,33,Non,Yes,Non,High,20,Higher,Stage1,0.94,Normal,30–49%,4
+132,45,Male,30 ≥BMI <35,1.63,Yes,Barcelona,1,3,1,16,Yes,Non,Yes,Normal,14,Normal,Elevate,0.96,Normal,50–79%,3
+133,68,Male,25≥ BMI <30,1.71,Non,Barcelona,2,1,1,15,Yes,Non,Non,Normal,13,Normal,Elevate,0.95,Normal,80% or above,2
+134,78,Male,25≥ BMI <30,1.5,Non,Barcelona,4,1,3,0,Non,Non,Non,Normal,13,Normal,Elevate,0.96,Normal,80% or above,1
+135,84,Male,25≥ BMI <30,1.62,Yes,Barcelona,3,3,2,38,Yes,Non,Yes,High,20,Higher,Stage2,0.92,Purlent,29% or less,3
+136,54,Female,21<BMI<25 ,1.67,Non,Barcelona,4,2,1,14,Non,Non,Non,Normal,16,Normal,Normal,0.96,Normal,80% or above,2
+137,64,Female,21<BMI<25 ,1.85,Non,Barcelona,3,2,2,35,Yes,Yes,Non,Normal,16,Normal,Elevate,0.97,Normal,80% or above,1
+138,66,Male,25≥ BMI <30,1.77,Non,Barcelona,4,1,2,28,Non,Non,Non,Normal,13,Normal,Normal,0.96,Normal,80% or above,1
+139,81,Male,25≥ BMI <30,1.68,Yes,Barcelona,1,4,3,0,Yes,Non,Yes,High,23,Higher,Crisis,0.92,Purlent,29% or less,4
+140,68,Female,25≥ BMI <30,1.69,Non,Barcelona,2,1,3,0,Yes,Non,Non,Normal,12,Normal,Normal,0.97,Normal,80% or above,1
+141,51,Male,30 ≥BMI <35,1.82,NoN,Barcelona,4,1,2,14,Yes,Non,Non,Normal,15,Normal,Elevate,0.95,Normal,80% or above,1
+142,69,Female,21<BMI<25 ,1.59,Non,Barcelona,3,2,3,0,Yes,Non,Non,Normal,12,Normal,Normal,0.97,Normal,80% or above,2
+143,63,Female,21<BMI<25 ,1.85,Non,Barcelona,1,4,1,32,Non,Yes,NoN,High,21,Higher,Stage2,0.93,Purlent,30–49%,4
+144,57,Female,30 ≥BMI <35,1.63,Yes,Barcelona,3,1,1,44,Yes,Yes,Non,Normal,18,Normal,Elevate,0.95,Purlent,50–79%,2
+145,46,Female,30 ≥BMI <35,1.88,Non,Barcelona,3,1,2,34,Yes,Non,Non,Normal,15,Normal,Normal,0.96,Normal,80% or above,1
+146,83,Male,<21 kg/m2,1.69,Yes,Barcelona,4,3,2,44,Yes,Non,Yes,High,21,Higher,Stage2,0.93,Purlent,30–49%,3
+147,84,Male,<21 kg/m2,1.78,Yes,Barcelona,2,1,3,0,Yes,Non,Non,Normal,18,Normal,Elevate,0.96,Normal,80% or above,2
+148,68,Male,21<BMI<25 ,1.56,Non,Barcelona,1,4,1,46,Yes,Non,Non,High,22,Higher,Crisis,0.89,Purlent,29% or less,4
+149,69,Female,25≥ BMI <30,1.79,Non,Barcelona,4,2,2,47,Non,Yes,Non,Normal,19,Higher,Stage1,0.95,Purlent,50–79%,2
+150,62,Male,<21 kg/m2,1.76,Yes,Barcelona,3,4,1,39,Yes,Non,Non,High,22,Higher,Crisis,0.9,Normal,30–49%,3
+151,82,Female,30 ≥BMI <35,1.59,Non,Barcelona,4,0,3,0,Yes,Non,Non,Normal,17,Normal,Normal,0.95,Normal,50–79%,1
+152,70,Female,21<BMI<25 ,1.57,Yes,Barcelona,2,3,3,0,Yes,Yes,Non,High,20,Higher,Stage2,0.93,Normal,29% or less,3
+153,58,Female,21<BMI<25 ,1.82,Non,Barcelona,4,1,2,42,Non,Yes,Non,Normal,13,Normal,Normal,0.95,Normal,80% or above,1
+154,53,Male,<21 kg/m2,1.8,Non,Barcelona,1,4,1,38,Non,Yes,Non,High,21,Higher,Stage2,0.93,Purlent,50–79%,4
+155,54,Female,<21 kg/m2,1.77,Yes,Barcelona,3,3,2,36,Yes,Non,Non,High,20,Normal,Stage1,0.95,Normal,50–79%,3
+156,65,Male,30 ≥BMI <35,1.61,Non,Barcelona,4,1,3,0,Non,Non,Non,Normal,15,Normal,Elevate,0.96,Normal,80% or above,2
+157,61,Male,21<BMI<25 ,1.57,Non,Barcelona,2,4,1,39,Yes,Non,Non,High,22,Higher,Stage2,0.93,Purlent,30–49%,4
+158,50,Female,25≥ BMI <30,1.78,Non,Barcelona,4,0,2,26,Yes,Non,Non,Normal,13,Normal,Normal,0.99,Normal,80% or above,1
+159,60,Male,25≥ BMI <30,1.69,Yes,Barcelona,3,4,1,45,Yes,Yes,Non,Normal,22,Higher,Stage2,0.93,purlent,30–49%,4
+160,45,Female,<21 kg/m2,1.84,Non,Barcelona,4,1,3,0,Yes,Non,Non,Normal,17,Normal,Normal,0.98,Normal,80% or above,1
+161,63,Female,21<BMI<25 ,1.58,Yes,Barcelona,2,2,2,13,Non,Non,Non,Normal,16,Normal,Elevate,0.96,Normal,80% or above,1
+162,80,Male,25≥ BMI <30,1.57,Non,Barcelona,1,4,1,59,Yes,Non,Yes,High,23,Higher,Crisis,0.89,Purlent,29% or less,4
+163,69,Male,30 ≥BMI <35,1.55,Yes,Barcelona,3,3,1,44,Non,Yes,Non,High,21,Higher,Stage2,0.92,Normal,29% or less,4
+164,74,Female,30 ≥BMI <35,1.79,Non,Barcelona,2,4,2,11,Yes,Non,Non,High,22,Higher,Crisis,0.91,Purlent,29% or less,4
+165,64,Male,<21 kg/m2,1.51,Non,Barcelona,4,0,3,0,Non,Non,Non,Normal,14,Normal,Normal,0.97,Normal,80% or above,1
+166,64,Female,25≥ BMI <30,1.8,Yes,Barcelona,3,2,2,28,Yes,Non,Non,Normal,17,Normal,Elevate,0.96,purlent,50–79%,2
+167,59,Male,<21 kg/m2,1.54,Non,Barcelona,1,3,3,0,Yes,Non,Non,High,22,Higher,Stage2,0.92,Normal,30–49%,4
+168,84,Female,30 ≥BMI <35,1.59,Yes,Barcelona,4,4,3,0,Yes,Yes,Yes,High,22,Higher,Crisis,0.9,Purlent,29% or less,4
+169,77,Male,30 ≥BMI <35,1.8,Yes,Barcelona,4,1,1,44,Yes,Non,Non,High,19,Normal,Stage1,0.95,Normal,50–79%,1
+170,46,Female,25≥ BMI <30,1.79,Non,Barcelona,2,2,3,0,Yes,Non,Non,Normal,16,Normal,Elevate,0.96,Normal,80% or above,2
+171,54,Male,<21 kg/m2,1.52,Non,Barcelona,1,3,1,35,Yes,Yes,Non,High,22,Higher,Stage2,0.93,Normal,30–49%,4
+172,77,Female,<21 kg/m2,1.58,Yes,Barcelona,3,4,1,21,Non,Non,Yes,High,24,Higher,Crisis,0.88,Purlent,29% or less,4
+173,76,Male,30 ≥BMI <35,1.61,Non,Barcelona,2,1,2,15,Yes,Non,Non,Normal,15,Normal,Elevate,0.95,Normal,80% or above,2
+174,55,Male,21<BMI<25 ,1.77,Non,Barcelona,1,2,2,13,Yes,Non,Non,Normal,14,Normal,Normal,0.96,Normal,80% or above,2
+175,68,Male,25≥ BMI <30,1.53,Non,Barcelona,4,2,1,21,Non,Yes,Non,Normal,16,Normal,Normal,0.96,Purlent,80% or above,1
+176,80,Female,<21 kg/m2,1.72,Yes,Barcelona,2,3,3,0,Yes,Non,Yes,Normal,18,Normal,Elevate,0.95,Normal,50–79%,1
+177,56,Male,21<BMI<25 ,1.5,Non,Barcelona,2,3,1,36,Non,Non,Non,High,21,Higher,Stage2,0.91,Normal,50–79%,4
+178,73,Female,<21 kg/m2,1.83,Non,Barcelona,1,1,3,0,Yes,Non,Non,Normal,17,Normal,Elevate,0.95,Normal,80% or above,1
+179,79,Male,21<BMI<25 ,1.89,Yes,Barcelona,3,4,3,0,Yes,Non,Yes,High,22,Higher,Crisis,0.9,Normal,29% or less,4
+180,55,Female,30 ≥BMI <35,1.78,Yes,Barcelona,4,2,1,43,Yes,Non,Non,Normal,15,Normal,Normal,0.97,Purlent,50–79%,1
+181,45,Male,30 ≥BMI <35,1.57,Non,Barcelona,1,2,2,33,Non,Non,Non,Normal,16,Normal,Normal,0.97,Normal,80% or above,1
+182,81,Male,30 ≥BMI <35,1.7,Yes,Barcelona,1,4,1,19,Yes,Non,Non,High,22,Higher,Stage2,0.93,Normal,30–49%,3
+183,50,Male,21<BMI<25 ,1.73,Non,Barcelona,2,1,1,45,Non,Yes,Non,Normal,18,Normal,Elevate,0.95,Purlent,50–79%,2
+184,83,Male,25≥ BMI <30,1.82,Non,Barcelona,3,4,3,0,Non,Non,Yes,High,20,Higher,Elevate,0.95,Normal,50–79%,2
+185,85,Male,21<BMI<25 ,1.74,Yes,Barcelona,1,4,1,58,Yes,Yes,Yes,High,22,Higher,Crisis,0.88,Purlent,29% or less,4
+186,62,Female,21<BMI<25 ,1.59,Non,Barcelona,4,3,2,32,Yes,Yes,Non,High,21,Higher,Elevate,0.94,Normal,30–49%,3
+187,60,Male,<21 kg/m2,1.68,Non,Barcelona,1,4,1,43,Non,Non,Non,High,22,Higher,Crisis,0.88,Purlent,29% or less,4
+188,49,Male,25≥ BMI <30,1.85,Non,Barcelona,2,3,1,39,Yes,Yes,Non,High,21,Higher,Stage2,0.93,Normal,30–49%,4
+189,86,Female,30 ≥BMI <35,1.7,Yes,Barcelona,4,0,3,0,Yes,Non,Yes,Normal,17,Normal,Normal,0.96,Normal,80% or above,1
+190,87,Male,30 ≥BMI <35,1.79,Non,Barcelona,2,3,2,10,Yes,Non,Yes,High,22,Higher,Stage1,0.93,Normal,30–49%,4
+191,76,Male,25≥ BMI <30,1.69,Yes,Barcelona,1,4,2,25,Non,Yes,Non,High,22,Higher,Stage2,0.9,Purlent,29% or less,3
+192,46,Male,25≥ BMI <30,1.78,Non,Barcelona,4,1,3,0,Non,Non,Non,Normal,14,Normal,Normal,0.97,Normal,80% or above,1
+193,46,Female,30 ≥BMI <35,1.7,Non,Barcelona,1,0,2,42,Yes,Non,Non,Normal,13,Normal,Normal,0.96,Normal,80% or above,1
+194,84,Male,25≥ BMI <30,1.84,Non,Barcelona,1,3,2,19,Yes,Non,Yes,High,21,Higher,Stage2,0.92,Normal,30–49%,4
+195,86,Male,<21 kg/m2,1.58,Yes,Barcelona,3,4,1,32,Yes,yes,Yes,High,22,Higher,Crisis,0.89,Purlent,29% or less,3
+196,80,Female,25≥ BMI <30,1.81,Non,Barcelona,4,2,3,0,Non,Non,Non,Normal,17,Normal,Elevate,0.95,Normal,80% or above,2
+197,83,Male,≥35 kg/m2,1.89,Yes,Barcelona,2,1,2,37,Yes,Non,Yes,Normal,17,Normal,Stage1,0.95,Purlent,50–79%,1
+198,56,Female,21<BMI<25 ,1.84,Non,Barcelona,4,1,3,0,Yes,Non,Non,Normal,13,Normal,Normal,0.96,Normal,80% or above,2
+199,63,Male,25≥ BMI <30,1.81,Non,Barcelona,2,3,1,29,Yes,Yes,Non,Normal,19,Normal,Stage1,0.96,Normal,50–79%,2
+200,72,Male,30 ≥BMI <35,1.89,Yes,Barcelona,3,4,2,18,Yes,Non,Non,High,20,Higher,Stage1,0.94,Normal,30–49%,3
+201,45,Female,30 ≥BMI <35,1.8,Non,Barcelona,4,1,3,0,Non,Non,Non,Normal,14,Normal,Normal,0.97,Normal,80% or above,2
+202,59,Female,≥35 kg/m2,1.5,Non,Barcelona,2,1,2,48,Yes,Non,Non,Normal,12,Normal,Normal,0.96,Normal,80% or above,1
+203,80,Male,25≥ BMI <30,1.61,Yes,Barcelona,1,4,3,0,Yes,Non,Yes,High,22,Higher,Stage2,0.9,Normal,29% or less,3
+204,57,Male,21<BMI<25 ,1.66,Non,Barcelona,4,2,1,16,Yes,Non,Non,Normal,16,Normal,Elevate,0.96,Purlent,50–79%,2
+205,87,Male,21<BMI<25 ,1.67,Yes,Barcelona,3,2,1,40,Yes,Non,Yes,High,20,Higher,Stage1,0.93,Normal,30–49%,2
+206,65,Female,21<BMI<25 ,1.62,Non,Barcelona,1,4,2,41,Non,Yes,Non,High,22,Higher,Crisis,0.91,Purlent,29% or less,4
+207,56,Female,21<BMI<25 ,1.66,Non,Barcelona,2,1,3,0,Non,Non,Non,Normal,17,Normal,Elevate,0.96,Normal, ,2
+208,49,Male,25≥ BMI <30,1.55,Yes,Barcelona,3,1,3,0,Yes,Yes,Non,Normal,15,Normal,Stage1,0.95,Normal,80% or above,1
+209,51,Male,≥35 kg/m2,1.89,Non,Barcelona,4,3,2,46,Non,Non,Non,High,22,Higher,Stage2,0.93,Purlent,30–49%,3
+210,49,Male,25≥ BMI <30,1.66,Non,Barcelona,4,2,1,36,Non,Non,Non,Normal,18,Normal,Elevate,0.96,Purlent,80% or above,1
+211,48,Male,<21 kg/m2,1.73,Non,Barcelona,2,2,3,0,Yes,Non,Non,Normal,16,Normal,Normal,0.96,Normal,80% or above,2
+212,57,Male,<21 kg/m2,1.64,Non,Barcelona,3,1,3,0,Non,Yes,Non,Normal,13,Normal,Normal,0.97,Normal,80% or above,2
+213,81,Female,25≥ BMI <30,1.82,Non,Barcelona,1,4,2,41,Non,Yes,Non,High,20,Higher,Stage2,0.92,Purlent,29% or less,3
+214,85,Male,30 ≥BMI <35,1.66,Yes,Barcelona,3,3,3,0,Yes,Non,Yes,High,20,Higher,Stage1,0.94,Normal,30–49%,4
+215,59,Female,≥35 kg/m2,1.64,Yes,Barcelona,4,0,1,28,Yes,Non,Non,Normal,15,Normal,Normal,0.98,Normal,80% or above,1
+216,60,Male,25≥ BMI <30,1.66,Non,Barcelona,2,2,1,32,Yes,Non,Non,Normal,18,Normal,Elevate,0.95,Purlent,50–79%,2
+217,55,Male,25≥ BMI <30,1.62,Yes,Barcelona,1,3,2,18,Non,Non,Non,High,21,Higher,Stage1,0.94,Normal,30–49%,3
+218,80,Male,30 ≥BMI <35,1.81,Non,Barcelona,2,2,3,0,Yes,Yes,Non,Normal,15,Normal,Elevate,0.96,Normal,80% or above,1
+219,68,Female,30 ≥BMI <35,1.87,Non,Barcelona,3,1,3,0,Yes,Non,Non,High,21,Higher,Stage1,0.94,Purlent,50–79%,2
+220,60,Female,25≥ BMI <30,1.63,Yes,Barcelona,3,4,2,38,Non,Non,Non,High,22,Higher,Crisis,0.9,Purlent,29% or less,3
+221,58,Female,25≥ BMI <30,1.88,Non,Barcelona,4,1,3,0,Yes,Non,Non,Normal,13,Normal,Normal,0.96,Normal,80% or above,2
+222,66,Male,25≥ BMI <30,1.51,Yes,Barcelona,3,4,2,56,Non,Non,Non,High,23,Higher,Crisis,0.88,Purlent,29% or less,3
+223,50,Male,30 ≥BMI <35,1.71,Non,Barcelona,1,2,3,0,Yes,Non,Non,Normal,15,Normal,Elevate,0.96,Normal,80% or above,2
+224,86,Female,25≥ BMI <30,1.62,Yes,Barcelona,3,4,3,0,Yes,Yes,Yes,High,21,Higher,Crisis,0.9,Normal,29% or less,4
+225,80,Female,25≥ BMI <30,1.85,Non,Barcelona,3,4,1,34,Non,Non,Non,High,22,Higher,Stage2,0.93,Purlent,29% or less,3
+226,45,Female,30 ≥BMI <35,1.6,Yes,Barcelona,1,2,1,11,Yes,Non,Yes,Normal,16,Normal,Normal,0.97,Normal,80% or above,1
+227,76,Female,<21 kg/m2,1.77,Non,Barcelona,2,2,2,26,Yes,Non,Non,Normal,18,Normal,Elevate,0.95,Purlent,50–79%,2
+228,50,Male,21<BMI<25 ,1.82,Non,Barcelona,1,3,1,43,Yes,Non,Non,High,23,Higher,Crisis,0.89,Purlent,29% or less,3
+229,75,Male,30 ≥BMI <35,1.67,Yes,Barcelona,2,4,3,0,Non,Yes,Yes,High,21,Higher,Stage2,0.93,Normal,29% or less,4
+230,45,Male,30 ≥BMI <35,1.8,Non,Barcelona,2,1,2,36,Yes,Non,Non,Normal,14,Normal,Normal,0.96,Normal,80% or above,1
+55,68,Female,25≥ BMI <30,1.82,Non,Barcelona,4,0,2,29,Non,Non,Non,Normal,18,Normal,Normal,0.96,Normal,80% or above,1
+175,64,Male,30 ≥BMI <35,1.79,Non,Barcelona,4,2,1,43,Yes,Non,Non,Normal,17,Normal,Normal,0.96,Normal,80% or above,1
+137,64,Female,21<BMI<25 ,1.83,Non,Barcelona,3,2,2,34,Non,Non,Non,Normal,15,Normal,Normal,0.97,Normal,80% or above,1
+64,83,Male,25≥ BMI <30,1.76,Non,Barcelona,3,1,3,0,Yes,Non,Non,Low,14,Normal,Elevate,0.95,Normal,50–79%,1
+43,51,Female,25≥ BMI <30,1.75,Non,Barcelona,4,0,3,0,Non,Non,Non,Normal,17,Normal,Normal,0.98,Normal,80% or above,1
+120,41,Male,21<BMI<25 ,1.86,Non,Barcelona,4,1,2,38,Non,Yes,Non,Normal,14,Higher,Elevate,0.97,Purlent,50–79%,1
+14,71,Male,21<BMI<25 ,1.78,Non,Barcelona,3,0,1,27,Non,Non,Non,Normal,17,Normal,Normal,0.96,Normal,80% or above,1
+56,62,Female,25≥ BMI <30,1.76,Non,Barcelona,3,1,2,24,Non,Non,Non,Normal,18,Normal,Normal,0.95,Normal,80% or above,1
+53,65,Female,<21 kg/m2,1.72,Non,Barcelona,3,0,3,0,Yes,Non,Non,Normal,16,Normal,Normal,0.98,Normal,80% or above,1
+96,61,Female,21<BMI<25 ,1.83,Non,Barcelona,4,0,3,0,Non,Non,Non,Normal,16,Higher,Normal,0.97,Normal,80% or above,1
+170,66,Female,<21 kg/m2,1.55,Non,Barcelona,3,2,1,18,Yes,Non,Non,Normal,16,Normal,Elevate,0.96,Normal,80% or above,1
+56,51,Male,25≥ BMI <30,1.88,Non,Barcelona,4,1,3,0,Non,Non,Non,Normal,16,Normal,Normal,0.97,Normal,80% or above,1
+185,75,Female,30 ≥BMI <35,1.7,Yes,Barcelona,3,2,1,29,Yes,Non,Non,Normal,16,Normal,Normal,0.96,Normal,80% or above,1
+53,64,Male,25≥ BMI <30,1.73,Non,Barcelona,3,0,3,1,Non,Non,Non,Normal,16,Higher,Elevate,0.98,Purulent,30–49%,1
+168,67,Male,<21 kg/m2,1.54,Non,Barcelona,4,0,3,0,Yes,Non,Non,Normal,14,Normal,Elevate,0.97,Normal,80% or above,1
+70,84,Male,21<BMI<25 ,1.71,Non,Barcelona,3,1,3,3,Yes,Non,Non,Low,14,Normal,Elevate,0.95,Normal,30–49%,1
+70,52,Female,21<BMI<25 ,1.77,Non,Barcelona,4,0,3,0,Non,Non,Non,Normal,16,Normal,Normal,0.96,Normal,80% or above,1
+84,86,Female,21<BMI<25 ,1.63,Non,Barcelona,4,0,3,0,Yes,Non,Yes,Normal,16,Normal,Stage1,0.98,Normal,30–49%,1
+141,51,Female,30 ≥BMI <35,1.82,Non,Barcelona,4,1,2,14,Non,Non,Non,Normal,15,Normal,Normal,0.95,Normal,80% or above,1
+123,81,Female,25≥ BMI <30,1.63,Non,Barcelona,4,1,3,0,Yes,Non,Non,Normal,15,Normal,Elevate,0.96,Normal,80% or above,1
+177,72,Female,<21 kg/m2,1.75,Yes,Barcelona,2,1,2,6,Non,Non,Non,Normal,17,Normal,Normal,0.95,Normal,80% or above,1
+139,45,Female,30 ≥BMI <35,1.87,Non,Barcelona,3,1,2,33,Yes,Non,Non,Normal,15,Normal,Normal,0.96,Normal,80% or above,1
+210,51,Female,30 ≥BMI <35,1.66,Non,Barcelona,4,2,1,35,Yes,Non,Non,Normal,18,Normal,Normal,0.96,Normal,80% or above,1
+100,47,Female,21<BMI<25 ,1.76,Non,Barcelona,4,1,3,0,Non,Non,Non,Normal,15,Normal,Normal,0.97,Normal,80% or above,1
+133,65,Female,21<BMI<25 ,1.71,Non,Barcelona,4,1,3,24,Non,Yes,Non,Normal,13,Normal,Elevate,0.96,Normal,80% or above,1
+83,59,Female,21<BMI<25 ,1.79,Non,Barcelona,3,0,3,0,Non,Non,Non,Normal,16,Lower,Normal,0.96,Normal,80% or above,1
+159,46,Male,21<BMI<25 ,1.82,Non,Barcelona,4,1,3,8,Non,Non,Non,Normal,16,Normal,Normal,0.98,Normal,80% or above,1
+17,78,Male,21<BMI<25 ,1.67,Non,Barcelona,4,0,1,27,Non,Non,Non,Normal,17,Normal,Normal,0.95,Normal,30–49%,1
+129,61,Female,21<BMI<25 ,1.67,Non,Barcelona,4,1,4,17,Non,Non,Non,Normal,14,Normal,Elevate,0.97,Normal,80% or above,1
+126,80,Female,25≥ BMI <30,1.61,Non,Barcelona,4,2,3,0,Non,Non,Non,Normal,15,Normal,Elevate,0.96,Normal,80% or above,1
+164,65,Female,<21 kg/m2,1.63,Yes,Barcelona,2,2,2,10,Non,Non,Non,Normal,16,Normal,Normal,0.96,Normal,80% or above,1
+31,54,Female,21<BMI<25 ,1.8,Non,Barcelona,3,1,3,0,Non,Non,Non,Normal,17,Normal,Normal,0.96,Normal,80% or above,1
+28,60,Male,25≥ BMI <30,1.81,Non,Barcelona,4,0,3,0,Non,Non,Non,Normal,15,Normal,Normal,0.97,Normal,80% or above,1
+74,51,Female,25≥ BMI <30,1.83,Non,Barcelona,3,1,3,0,Non,Non,Non,Normal,16,Normal,Normal,0.97,Normal,80% or above,1
+72,58,Male,21<BMI<25 ,1.97,Non,Barcelona,2,2,1,40,Non,Yes,Non,Normal,18,Higher,Elevate,0.95,Purlent,50–79%,1
+137,66,Female,21<BMI<25 ,1.78,Non,Barcelona,4,1,2,29,Non,Non,Non,Normal,13,Normal,Normal,0.96,Normal,80% or above,1
+105,51,Male,21<BMI<25 ,1.82,Non,Barcelona,4,1,1,50,Non,Yes,Non,Normal,14,Higher,Elevate,0.97,Purlent,50–79%,1
+89,61,Female,21<BMI<25 ,1.84,Non,Barcelona,4,0,3,0,Non,Non,Non,Normal,16,Normal,Normal,0.97,Normal,80% or above,1
+32,48,Male,25≥ BMI <30,1.74,Non,Barcelona,3,0,3,0,Non,Non,Non,Normal,17,Normal,Normal,0.97,Normal,80% or above,1
+173,58,Male,<21 kg/m2,1.6,Non,Barcelona,4,0,3,0,Yes,Non,Non,Normal,14,Normal,Normal,0.97,Normal,80% or above,1
+25,56,Male,25≥ BMI <30,1.75,Non,Barcelona,3,0,3,0,Non,Non,Non,Normal,16,Normal,Normal,0.97,Normal,80% or above,1
+118,53,Male,30 ≥BMI <35,1.69,Non,Barcelona,3,2,2,34,Non,Yes,Non,Normal,17,Normal,Elevate,0.96,Normal,80% or above,1
+155,60,Male,25≥ BMI <30,1.65,Non,Barcelona,3,2,2,13,Yes,Non,Non,Normal,16,Normal,Normal,0.96,Normal,80% or above,1
+70,52,Female,21<BMI<25 ,1.76,Non,Barcelona,4,0,3,0,Non,Non,Non,Normal,16,Normal,Normal,0.96,Normal,80% or above,1
+156,53,Female,30 ≥BMI <35,1.8,Non,Barcelona,4,0,2,32,Non,Non,Non,Normal,13,Normal,Normal,0.97,Normal,80% or above,1
+81,61,Female,21<BMI<25 ,1.81,Non,Barcelona,4,0,3,0,Non,Non,Non,Normal,16,Normal,Normal,0.96,Normal,80% or above,1
+11,64,Male,21<BMI<25 ,1.87,Non,Barcelona,2,1,1,27,Non,Non,Non,Normal,16,Normal,Normal,0.97,Normal,30–49%,1
+189,81,Female,25≥ BMI <30,1.86,Non,Barcelona,3,1,2,39,Yes,Non,Non,Normal,18,Normal,Normal,0.95,Purlent,80% or above,1
+86,55,Female,25≥ BMI <30,1.74,Non,Barcelona,2,0,3,0,Non,Non,Non,Normal,17,Normal,Normal,0.96,Normal,80% or above,1
+134,64,Female,21<BMI<25 ,1.79,Non,Barcelona,3,2,3,31,Non,Non,Non,Normal,15,Normal,Normal,0.97,Normal,80% or above,1
+209,49,Female,30 ≥BMI <35,1.66,Non,Barcelona,4,2,1,36,Yes,Non,Non,Normal,18,Normal,Normal,0.96,Normal,80% or above,1
+59,53,Male,25≥ BMI <30,1.81,Non,Barcelona,3,1,3,0,Non,Non,Non,Normal,15,Normal,Normal,0.98,Normal,80% or above,1
+161,63,Male,<21 kg/m2,1.57,Non,Barcelona,2,2,2,12,Yes,Non,Non,Normal,16,Normal,Normal,0.96,Normal,80% or above,1
+15,62,Female,21<BMI<25 ,1.85,Non,Barcelona,2,1,2,15,Non,Non,Non,Normal,16,Normal,Normal,0.97,Normal,80% or above,1
+129,42,Male,21<BMI<25 ,1.86,Non,Barcelona,4,1,2,32,Non,Yes,Non,Normal,14,Normal,Elevate,0.97,Normal,80% or above,1
+112,60,Female,25≥ BMI <30,1.82,Non,Barcelona,4,1,3,0,Non,Non,Non,Normal,15,Normal,Normal,0.97,Normal,80% or above,1
+180,50,Male,30 ≥BMI <35,1.68,Non,Barcelona,3,2,1,38,Yes,Non,Non,Normal,15,Normal,Normal,0.97,Normal,80% or above,1
+39,48,Male,21<BMI<25 ,1.63,Non,Barcelona,4,0,3,0,Non,Non,Non,Normal,16,Normal,Normal,0.98,Normal,80% or above,1
+213,56,Female,30 ≥BMI <35,1.65,Non,Barcelona,4,1,1,30,Yes,Non,Non,Normal,16,Normal,Normal,0.97,Normal,80% or above,1
+172,80,Female,30 ≥BMI <35,1.7,Non,Barcelona,2,3,3,0,Yes,Non,Non,Normal,18,Normal,Normal,0.95,Normal,80% or above,1
+59,58,Male,25≥ BMI <30,1.76,Non,Barcelona,2,1,3,0,Non,Non,Non,Normal,15,Normal,Normal,0.98,Normal,80% or above,1
+185,51,Female,30 ≥BMI <35,1.74,Non,Barcelona,3,1,1,43,Yes,Non,Non,Normal,14,Normal,Normal,0.97,Normal,80% or above,1
+132,49,Female,21<BMI<25 ,1.77,Non,Barcelona,2,0,3,0,Non,Non,Non,Normal,14,Normal,Normal,0.98,Normal,80% or above,1
+20,81,Male,<21 kg/m2,1.71,Non,Barcelona,4,0,3,3,Yes,Non,Non,Normal,17,Normal,Normal,0.97,Normal,30–49%,1
+113,68,Male,25≥ BMI <30,1.72,Non,Barcelona,4,1,1,29,Non,Non,Non,Normal,15,Normal,Elevate,0.96,Normal,80% or above,1
+52,77,Female,25≥ BMI <30,1.81,Non,Barcelona,4,1,2,36,Non,Non,Non,Normal,18,Higher,Normal,0.95,Normal,80% or above,1
+31,49,Female,21<BMI<25 ,1.72,Non,Barcelona,4,0,3,0,Non,Non,Non,Normal,17,Normal,Normal,0.97,Normal,80% or above,1
+174,72,Male,<21 kg/m2,1.58,Non,Barcelona,4,0,3,0,Yes,Non,Non,Normal,15,Normal,Elevate,0.97,Normal,80% or above,1
+68,66,Male,25≥ BMI <30,1.74,Non,Barcelona,3,1,3,0,Non,Non,Non,Normal,16,Normal,Normal,0.97,Normal,80% or above,2
+199,64,Male,25≥ BMI <30,1.81,Non,Barcelona,2,3,1,29,Yes,Non,Non,Normal,19,Normal,Elevate,0.96,Purlent,50–79%,2
+96,69,Male,21<BMI<25 ,1.74,Non,Barcelona,3,2,3,0,Non,Non,Non,Normal,15,Normal,Elevate,0.97,Normal,80% or above,2
+57,59,Male,30 ≥BMI <35 ,1.84,Non,Barcelona,3,1,3,0,Non,Non,Non,Normal,17,Normal,Elevate,0.96,Normal,80% or above,2
+141,57,Male,21<BMI<25 ,1.65,Non,Barcelona,4,2,2,10,Yes,Non,Non,Normal,16,Normal,Elevate,0.96,Normal,80% or above,2
+25,54,Male,21<BMI<25 ,1.66,Non,Barcelona,3,2,3,0,Non,Yes,Non,Normal,19,Normal,Elevate,0.95,Normal,80% or above,2
+80,65,Male,21<BMI<25 ,1.89,Non,Barcelona,4,2,3,0,Non,Non,Non,Normal,18,Normal,Normal,0.95,Normal,80% or above,2
+97,48,Male,21<BMI<25 ,1.79,Non,Barcelona,3,1,3,0,Non,Yes,Non,Normal,16,Normal,Normal,0.96,Normal,80% or above,2
+162,69,Male,21<BMI<25 ,1.61,Non,Barcelona,3,1,3,6,Yes,Non,Non,Normal,15,Normal,Elevate,0.96,Normal,80% or above,2
+60,59,Male,21<BMI<25 ,1.82,Non,Barcelona,3,1,2,24,Non,Yes,Non,High,17,Normal,Elevate,0.95,Normal,80% or above,2
+77,91,Male,25≥ BMI <30,1.79,Non,Barcelona,4,3,3,0,Non,Non,Non,Normal,12,Normal,Normal,0.91,Normal,80% or above,2
+104,67,Male,21<BMI<25 ,1.81,Non,Barcelona,2,2,1,21,Yes,Non,Non,Normal,16,Higher,Elevate,0.97,Normal,80% or above,2
+102,71,Male,21<BMI<25 ,1.78,Non,Barcelona,2,2,1,20,Non,Yes,Non,Normal,17,Normal,Elevate,0.95,Normal,80% or above,2
+102,55,Female,30 ≥BMI <35,1.71,Non,Barcelona,4,2,3,0,Non,Yes,Non,Normal,17,Normal,Elevate,0.96,Normal,80% or above,2
+213,54,Female,<21 kg/m2,1.68,Non,Barcelona,2,1,3,0,Yes,Non,Non,Normal,16,Normal,Normal,0.96,Normal,80% or above,2
+184,51,Male,21<BMI<25 ,1.74,Non,Barcelona,2,1,1,44,Yes,Non,Non,Normal,18,Normal,Elevate,0.95,Purlent,50–79%,2
+208,78,Male,21<BMI<25 ,1.67,Non,Barcelona,3,2,1,37,Yes,Non,Non,Normal,19,Normal,Stage1,0.94,Normal,50–79%,2
+146,83,Male,30 ≥BMI <35,1.76,Non,Barcelona,2,1,3,0,Yes,Non,Non,Normal,17,Normal,Elevate,0.96,Normal,80% or above,2
+210,49,Female,<21 kg/m2,1.72,Non,Barcelona,2,2,3,0,Yes,Non,Non,Normal,16,Normal,Normal,0.96,Normal,80% or above,2
+118,81,Male,30 ≥BMI <35,1.74,Non,Barcelona,4,2,3,0,Yes,Non,Non,Normal,18,Normal,Elevate,0.94,Normal,80% or above,2
+224,75,Male,21<BMI<25 ,1.77,Non,Barcelona,2,2,2,26,Yes,Non,Non,Normal,18,Normal,Stage1,0.95,Purlent,50–79%,2
+17,51,Male,21<BMI<25 ,1.65,Non,Barcelona,2,2,3,7,Non,Yes,Non,Normal,18,Normal,Elevate,0.96,Normal,80% or above,2
+207,57,Male,21<BMI<25 ,1.71,Non,Barcelona,3,1,3,0,Non,Non,Non,Normal,13,Normal,Normal,0.97,Normal,80% or above,2
+193,59,Male,25≥ BMI <30,1.78,Non,Barcelona,2,2,1,34,Yes,Non,Non,Normal,19,Normal,Elevate,0.96,Purlent,50–79%,2
+51,63,Female,21<BMI<25 ,1.83,Non,Barcelona,4,2,3,0,Non,Yes,Non,Normal,18,Normal,Elevate,0.95,Normal,80% or above,2
+54,67,Male,25≥ BMI <30,1.77,Yes,Barcelona,2,1,2,28,Non,Yes,Yes,Normal,16,Normal,Elevate,0.96,Normal,80% or above,2
+121,61,Male,25≥ BMI <30,1.87,Non,Barcelona,3,2,3,0,Yes,Non,Non,Normal,16,Normal,Elevate,0.95,Normal,80% or above,2
+138,60,Male,21<BMI<25 ,1.64,Non,Barcelona,4,2,2,9,Yes,Non,Non,Normal,14,Normal,Elevate,0.96,Normal,80% or above,2
+199,64,Male,25≥ BMI <30,1.81,Non,Barcelona,2,3,1,29,Yes,Non,Non,Normal,19,Normal,Elevate,0.96,Purlent,50–79%,2
+121,70,Male,30 ≥BMI <35,1.86,Non,Barcelona,4,2,3,2,Yes,Non,Non,Normal,17,Normal,Elevate,0.95,Normal,80% or above,2
+109,69,Female,21<BMI<25 ,1.76,Non,Barcelona,2,2,1,29,Non,Yes,Non,Normal,17,Higher,Elevate,0.95,Purlent,50–79%,2
+44,93,Female,25≥ BMI <30,1.81,Non,Barcelona,3,2,2,29,Non,Yes,Non,Low,17,Normal,Elevate,0.95,Normal,80% or above,2
+51,88,Female,25≥ BMI <30,1.85,Non,Barcelona,3,2,2,26,Non,Yes,Non,Low,17,Normal,Elevate,0.96,Normal,80% or above,2
+183,82,Male,21<BMI<25 ,1.82,Non,Barcelona,3,4,3,1,Yes,Non,Non,Normal,20,Normal,Elevate,0.95,Normal,80% or above,2
+102,71,Male,21<BMI<25 ,1.78,Non,Barcelona,2,2,1,20,Non,Yes,Non,Normal,17,Normal,Elevate,0.95,Normal,80% or above,2
+221,50,Female,<21 kg/m2,1.71,Non,Barcelona,1,2,3,0,Yes,Non,Non,Normal,15,Normal,Normal,0.96,Normal,80% or above,2
+92,71,Male,21<BMI<25 ,1.81,Non,Barcelona,3,2,2,13,Non,Yes,Non,Normal,18,Normal,Elevate,0.94,Normal,80% or above,2
+25,54,Male,21<BMI<25 ,1.67,Non,Barcelona,3,2,3,0,Non,Yes,Non,Normal,19,Normal,Elevate,0.95,Normal,80% or above,2
+118,86,Male,25≥ BMI <30,1.65,Non,Barcelona,4,2,3,0,Yes,Non,Non,Normal,19,Normal,Elevate,0.94,Normal,80% or above,2
+204,73,Male,25≥ BMI <30,1.67,Non,Barcelona,3,2,1,29,Yes,Non,Non,Normal,18,Normal,Elevate,0.94,Purlent,50–79%,2
+60,57,Male,25≥ BMI <30,1.89,Non,Barcelona,4,2,3,10,Non,Yes,Non,High,18,Normal,Elevate,0.95,Normal,80% or above,2
+7,69,Female,21<BMI<25 ,1.7,Non,Barcelona,1,2,1,28,Non,Non,Non,High,17,Higher,Elevate,0.96,Normal,50–79%,2
+182,82,Male,30 ≥BMI <35,1.79,Non,Barcelona,3,4,3,2,Yes,Non,Non,Normal,19,Normal,Elevate,0.95,Normal,80% or above,2
+202,52,Male,21<BMI<25 ,1.72,Non,Barcelona,4,2,2,10,Yes,Non,Non,Normal,15,Normal,Normal,0.96,Normal,80% or above,2
+46,79,Female,25≥ BMI <30,1.79,Non,Barcelona,2,1,2,29,Non,Yes,Non,Low,16,Normal,Elevate,0.96,Normal,80% or above,2
+70,66,Male,21<BMI<25 ,1.84,Non,Barcelona,3,2,1,21,Non,Non,Non,Normal,18,Normal,Elevate,0.96,Normal,50–79%,2
+211,56,Male,21<BMI<25 ,1.65,Non,Barcelona,3,1,3,0,Yes,Non,Non,Normal,13,Normal,Normal,0.97,Normal,80% or above,2
+16,75,Female,25≥ BMI <30,1.9,Non,Barcelona,2,1,2,47,Non,Non,Non,Low,17,Higher,Stage1,0.97,Normal,30–49%,2
+145,61,Female,25≥ BMI <30,1.68,Non,Barcelona,3,1,1,45,Yes,Non,Non,Normal,18,Normal,Elevate,0.95,Normal,80% or above,2
+65,57,Male,21<BMI<25 ,1.84,Non,Barcelona,3,1,2,21,Non,Non,Non,Normal,18,Normal,Elevate,0.95,Normal,80% or above,2
+30,61,Female,21<BMI<25 ,1.67,Non,Barcelona,3,2,3,0,Non,Yes,Non,Normal,19,Normal,Elevate,0.95,Normal,80% or above,2
+8,82,Male,25≥ BMI <30,1.88,Non,Barcelona,2,1,2,38,Yes,Non,Yes,Low,17,Higher,Stage1,0.97,Normal,50–79%,2
+44,93,Female,25≥ BMI <30,1.83,Non,Barcelona,3,2,2,25,Non,Yes,Non,Low,17,Normal,Elevate,0.96,Normal,80% or above,2
+83,65,Male,21<BMI<25 ,1.88,Non,Barcelona,3,1,3,0,Non,Non,Non,Normal,16,Normal,Elevate,0.97,Normal,80% or above,2
+198,61,Male,21<BMI<25 ,1.82,Non,Barcelona,2,3,1,23,Yes,Non,Non,Normal,18,Normal,Elevate,0.96,Purlent,50–79%,2
+221,57,Female,<21 kg/m2,1.78,Non,Barcelona,2,2,3,0,Yes,Non,Non,Normal,17,Normal,Normal,0.95,Normal,80% or above,2
+154,65,Male,30 ≥BMI <35,1.61,Non,Barcelona,4,1,3,0,Yes,Non,Non,Normal,15,Normal,Elevate,0.96,Normal,80% or above,2
+160,66,Male,21<BMI<25 ,1.8,Non,Barcelona,3,2,2,34,Yes,Yes,Non,Normal,18,Normal,Elevate,0.96,Purlent,50–79%,2
+41,83,Female,21<BMI<25 ,1.7,Non,Barcelona,4,2,1,37,Yes,Non,Yes,Normal,19,Higher,Elevate,0.93,Normal,80% or above,2
+116,81,Male,30 ≥BMI <35,1.66,Non,Barcelona,3,2,3,0,Yes,Non,Non,Normal,17,Normal,Elevate,0.95,Normal,80% or above,2
+155,67,Female,25≥ BMI <30,1.63,Non,Barcelona,4,1,3,0,Yes,Non,Non,Normal,15,Normal,Elevate,0.96,Normal,80% or above,2
+205,55,Male,<21 kg/m2,1.68,Non,Barcelona,3,2,2,12,Yes,Non,Non,Normal,16,Normal,Normal,0.96,Normal,80% or above,2
+214,52,Male,30 ≥BMI <35,1.78,Non,Barcelona,3,2,3,0,Yes,Non,Non,Normal,15,Normal,Elevate,0.96,Normal,80% or above,2
+204,87,Male,25≥ BMI <30,1.67,Non,Barcelona,3,2,1,40,Yes,Non,Non,Normal,20,Normal,Elevate,0.93,Purlent,50–79%,2
+161,69,Male,21<BMI<25 ,1.61,Non,Barcelona,3,1,3,5,Yes,Non,Non,Normal,15,Normal,Elevate,0.96,Normal,80% or above,2
+198,53,Male,21<BMI<25 ,1.83,Non,Barcelona,4,1,3,0,Non,Non,Non,Normal,13,Normal,Normal,0.96,Normal,80% or above,2
+133,57,Male,30 ≥BMI <35,1.71,Non,Barcelona,4,2,1,12,Yes,Non,Non,Normal,16,Normal,Elevate,0.96,Normal,80% or above,2
+220,63,Male,<21 kg/m2,1.88,Non,Barcelona,4,1,3,0,Yes,Non,Non,Normal,17,Normal,Normal,0.95,Normal,80% or above,2
+162,56,Male,21<BMI<25 ,1.7,Non,Barcelona,3,1,3,0,Yes,Non,Non,Normal,15,Normal,Elevate,0.96,Normal,80% or above,2
+130,68,Female,21<BMI<25 ,1.72,Non,Barcelona,3,3,1,53,Yes,Non,Non,Normal,20,Normal,Elevate,0.92,Normal,80% or above,2
+178,54,Male,25≥ BMI <30,1.75,Non,Barcelona,2,1,1,40,Yes,Non,Non,Normal,18,Normal,Elevate,0.95,Normal,50–79%,2
+45,88,Female,25≥ BMI <30,1.82,Non,Barcelona,3,2,2,28,Non,Yes,Non,Low,17,Normal,Elevate,0.96,Normal,80% or above,2
+114,80,Male,<21 kg/m2,1.75,Yes,Barcelona,2,4,1,47,Yes,Non,Non,High,22,Higher,Crisis  ,0.89,Purlent,29% or less,3
+197,70,Male,25≥ BMI <30,1.84,Yes,Barcelona,3,4,2,21,Yes,Non,Non,High,20,Higher,Stage2,0.94,Normal,29% or less,3
+104,56,Female,30 ≥BMI <35 ,1.78,Yes,Barcelona,3,3,1,35,Non,Non,Non,High,20,Higher,Crisis  ,0.93,Normal,29% or less,3
+22,88,Female,30 ≥BMI <35 ,1.78,Non,Barcelona,2,3,1,49,Yes,Non,Yes,High ,21,Higher,Stage 2,0.92,Normal,30–49%,3
+112,57,Male,30 ≥BMI <35 ,1.82,Yes,Barcelona,3,3,1,38,Non,Non,Non,High,20,Higher,Crisis  ,0.92,Normal,29% or less,3
+74,69,Female,30 ≥BMI <35 ,1.76,Yes,Barcelona,2,4,1,52,Non,Non,Non,High,22,Higher,Crisis ,0.91,Normal,29% or less,3
+208,51,Male,25≥ BMI <30,1.88,Yes,Barcelona,4,3,2,46,Non,Non,Non,High,22,Higher,Crisis,0.93,Purlent,29% or less,3
+15,53,Female,21<BMI<25 ,1.79,Non,Barcelona,2,4,1,38,Non,Non,Non,High,22,Higher,Crisis ,0.89,Purulent,29% or less,3
+115,79,Male,<21 kg/m2,1.75,Yes,Barcelona,2,4,1,48,Yes,Non,Non,High,22,Higher,Crisis  ,0.89,Purlent,29% or less,3
+137,80,Male,<21 kg/m2,1.54,Yes,Barcelona,1,3,3,0,Yes,Non,Yes,High,19,Higher,Stage2,0.93,Normal,50–79%,3
+213,81,Male,25≥ BMI <30,1.82,Yes,Barcelona,1,4,2,40,Non,Non,Non,High,20,Higher,Crisis,0.92,Purlent,29% or less,3
+219,62,Male,25≥ BMI <30,1.68,Yes,Barcelona,2,3,2,22,Non,Non,Non,High,21,Higher,Crisis,0.94,Purlent,29% or less,3
+78,71,Female,30 ≥BMI <35 ,1.67,Yes,Barcelona,2,3,1,55,Non,Non,Non,High,20,Higher,Crisis ,0.94,Normal,29% or less,3
+221,63,Male,25≥ BMI <30,1.56,Non,Barcelona,3,4,2,48,Non,Non,Non,High,23,Higher,Crisis,0.89,Purlent,29% or less,3
+90,79,Male,<21 kg/m2,1.67,Yes,Barcelona,2,3,1,39,Non,Non,Non,High,22,Higher,Crisis  ,0.89,Purlent,29% or less,3
+134,83,Male,<21 kg/m2,1.62,Yes,Barcelona,3,3,2,39,Yes,Non,Yes,High,20,Higher,Crisis,0.92,Purlent,30–49%,3
+78,67,Male,30 ≥BMI <35 ,1.77,Yes,Barcelona,3,4,1,42,Non,Non,Non,High,22,Higher,Crisis  ,0.89,Purlent,29% or less,3
+89,78,Male,<21 kg/m2,1.7,Yes,Barcelona,1,4,2,42,Yes,Non,Non,High,21,Higher,Crisis  ,0.9,Purlent,29% or less,3
+150,70,Male,<21 kg/m2,1.73,Yes,Barcelona,4,3,2,40,Yes,Non,Yes,High,21,Higher,Stage2,0.94,Normal,30–49%,3
+141,83,Male,<21 kg/m2,1.66,Yes,Barcelona,4,3,2,42,Yes,Non,Non,High,21,Higher,Crisis,0.93,Purlent,30–49%,3
+116,84,Female,<21 kg/m2,1.73,Yes,Barcelona,3,2,3,0,Yes,Non,Yes,High,18,Higher,Stage1,0.95,Normal,50–79%,3
+33,77,Female,30 ≥BMI <35 ,1.63,Non,Barcelona,2,3,1,39,Yes,Non,Non,High ,21,Higher,Stage2 ,0.92,Normal,30–49%,3
+8,59,Male,21<BMI<25 ,1.77,Yes,Barcelona,3,3,1,16,Non,Non,Non,High,19,Higher,Crisis,0.95,Purulent,29% or less,3
+87,77,Male,30 ≥BMI <35 ,1.68,Yes,Barcelona,2,4,2,40,Non,Non,Non,High,21,Higher,Crisis  ,0.9,Purlent,29% or less,3
+184,80,Male,25≥ BMI <30,1.73,Yes,Barcelona,1,4,1,19,Yes,Yes,Non,High,22,Higher,Stage2,0.93,Normal,29% or less,3
+28,69,Male,30 ≥BMI <35 ,1.6,Non,Barcelona,3,3,1,37,Non,Non,Non,High,20,Higher,Crisis ,0.93,Purulent,29% or less,3
+128,53,Male,<21 kg/m2,1.67,Yes,Barcelona,2,3,1,31,Yes,Non,Non,High,17,Higher,Stage2,0.93,Normal,30–49%,3
+205,83,Male,25≥ BMI <30,1.73,Yes,Barcelona,2,4,2,37,Non,Non,Non,High,21,Higher,Crisis,0.91,Purlent,29% or less,3
+212,55,Male,25≥ BMI <30,1.78,Yes,Barcelona,4,3,2,49,Non,Non,Non,High,22,Higher,Crisis,0.92,Purlent,29% or less,3
+15,57,Female,21<BMI<25 ,1.73,Non,Barcelona,1,3,1,35,Non,Non,Non,High,20,Higher,Crisis ,0.92,Purulent,29% or less,3
+186,65,Male,30 ≥BMI <35,1.61,Yes,Barcelona,3,3,2,31,Yes,Non,Non,High,21,Higher,Stage2,0.93,Purlent,30–49%,3
+223,74,Male,25≥ BMI <30,1.79,Non,Barcelona,3,4,1,35,Non,Non,Non,High,22,Higher,Stage2,0.92,Purlent,29% or less,3
+47,70,Female,30 ≥BMI <35 ,1.65,Non,Barcelona,1,3,1,53,Yes,Non,Non,High ,21,Higher,Crisis ,0.91,Normal,29% or less,3
+23,64,Female,21<BMI<25 ,1.65,Non,Barcelona,2,3,1,36,Non,Non,Non,High ,20,Higher,Crisis ,0.93,Purulent,29% or less,3
+74,76,Male,30 ≥BMI <35 ,1.71,Yes,Barcelona,1,3,1,61,Non,Non,Non,High,21,Higher,Crisis  ,0.93,Purlent,29% or less,3
+31,72,Female,30 ≥BMI <35 ,1.63,Non,Barcelona,2,3,1,56,Yes,Non,Non,High ,21,Higher,Stage2 ,0.93,Normal,30–49%,3
+217,55,Male,25≥ BMI <30,1.64,Yes,Barcelona,1,3,2,20,Non,Non,Non,High,21,Higher,Crisis,0.94,Purlent,29% or less,3
+34,79,Female,30 ≥BMI <35 ,1.72,Non,Barcelona,3,3,1,49,Yes,Non,Non,High ,22,Higher,Crisis ,0.91,Normal,29% or less,3
+200,78,Male,30 ≥BMI <35,1.75,Yes,Barcelona,1,4,2,32,Yes,Non,Non,High,21,Higher,Stage2,0.91,Normal,30–49%,3
+227,53,Male,25≥ BMI <30,1.82,Yes,Barcelona,1,3,1,42,Non,Non,Non,High,23,Higher,Crisis,0.89,Purlent,29% or less,3
+213,57,Male,25≥ BMI <30,1.75,Yes,Barcelona,4,3,2,50,Non,Non,Non,High,22,Higher,Crisis,0.91,Purlent,29% or less,3
+213,56,Female,25≥ BMI <30,1.76,Non,Barcelona,4,3,2,49,Non,Non,Non,High,22,Higher,Stage2,0.91,Purlent,29% or less,3
+29,89,Female,30 ≥BMI <35 ,1.74,Non,Barcelona,1,4,1,46,Yes,Non,Yes,High ,22,Higher,Stage 2,0.91,Normal,30–49%,3
+213,53,Male,25≥ BMI <30,1.73,Yes,Barcelona,2,3,2,29,Non,Non,Non,High,21,Higher,Crisis,0.94,Purlent,29% or less,3
+211,52,Male,25≥ BMI <30,1.82,Yes,Barcelona,3,3,2,38,Non,Non,Non,High,22,Higher,Crisis,0.93,Purlent,29% or less,3
+189,73,Male,25≥ BMI <30,1.59,Yes,Barcelona,4,3,2,32,Yes,Yes,Non,High,21,Higher,Stage2,0.92,Normal,30–49%,3
+212,53,Male,25≥ BMI <30,1.79,Yes,Barcelona,3,3,2,35,Non,Non,Non,High,22,Higher,Crisis,0.93,Purlent,29% or less,3
+33,80,Female,30 ≥BMI <35 ,1.73,Yes,Barcelona,3,3,1,46,Yes,Non,Non,High ,22,Higher,Stage2 ,0.91,Normal,30–49%,3
+128,47,Male,30 ≥BMI <35 ,1.66,Yes,Barcelona,1,3,1,19,Non,Non,Non,High,15,Higher,Crisis  ,0.95,Normal,29% or less,3
+33,74,Female,30 ≥BMI <35 ,1.61,Yes,Barcelona,2,3,1,56,Yes,Non,Non,High ,21,Higher,Stage2 ,0.93,Normal,30–49%,3
+44,69,Female,30 ≥BMI <35 ,1.63,Yes,Barcelona,1,3,1,53,Yes,Non,Yes,High ,21,Higher,Crisis ,0.92,Normal,29% or less,3
+137,84,Male,<21 kg/m2,1.64,Yes,Barcelona,3,3,2,40,Yes,Non,Non,High,20,Higher,Crisis,0.92,Purlent,30–49%,3
+39,89,Female,30 ≥BMI <35 ,1.68,Non,Barcelona,1,4,1,42,Yes,Non,Non,High ,22,Higher,Stage2 ,0.9,Normal,30–49%,3
+149,63,Male,<21 kg/m2,1.73,Yes,Barcelona,3,3,2,37,Yes,Non,Non,High,20,Higher,Stage2,0.94,Purlent,30–49%,3
+15,56,Female,21<BMI<25 ,1.74,Non,Barcelona,1,3,1,35,Non,Non,Non,High,20,Higher,Stage1,0.92,Purulent,29% or less,3
+77,75,Female,30 ≥BMI <35 ,1.7,Yes,Barcelona,1,3,1,53,Non,Non,Non,High,21,Higher,Crisis ,0.92,Normal,29% or less,3
+192,75,Male,30 ≥BMI <35,1.73,Yes,Barcelona,1,4,2,24,Yes,Yes,Non,High,22,Higher,Stage2,0.91,Normal,30–49%,3
+27,71,Male,<21 kg/m2,1.61,Non,Barcelona,3,3,1,33,Non,Non,Non,High,20,Higher,Stage1,0.93,Purulent,30–49%,3
+129,75,Male,<21 kg/m2,1.67,Yes,Barcelona,3,3,2,45,Yes,Non,Non,High,20,Higher,Stage2,0.91,Purlent,30–49%,3
+77,75,Male,<21 kg/m2,1.7,Yes,Barcelona,1,3,1,53,Non,Non,Non,High,21,Higher,Crisis  ,0.92,Purlent,29% or less,3
+40,85,Female,30 ≥BMI <35 ,1.66,Non,Barcelona,2,4,1,49,Yes,Non,Non,High ,22,Higher,Crisis ,0.91,Normal,29% or less,3
+12,85,Female,30 ≥BMI <35 ,1.82,Non,Barcelona,2,3,1,52,Yes,Non,Yes,High ,21,Higher,Stage 2,0.93,Normal,30–49%,3
+27,78,Female,<21 kg/m2,1.62,Yes,Barcelona,3,3,1,65,Yes,Non,Yes,High ,21,Higher,Stage 2,0.93,Normal,30–49%,3
+81,87,Male,30 ≥BMI <35 ,1.71,Yes,Barcelona,2,3,1,36,Non,Non,Non,High,21,Higher,Crisis  ,0.91,Purlent,29% or less,3
+37,85,Female,30 ≥BMI <35 ,1.66,Non,Barcelona,1,4,1,41,Yes,Non,Non,High ,22,Higher,Stage2 ,0.91,Normal,30–49%,3
+123,64,Male,<21 kg/m2,1.72,Yes,Barcelona,3,4,1,50,Yes,Non,Non,High,21,Higher,Stage2,0.9,Normal,30–49%,3
+77,78,Female,<21 kg/m2,1.77,Yes,Barcelona,3,4,1,39,Non,Non,Non,High,22,Higher,Crisis  ,0.9,Purlent,29% or less,3
+84,70,Female,30 ≥BMI <35 ,1.65,Yes,Barcelona,2,3,2,40,Non,Non,Non,High,20,Higher,Crisis  ,0.92,Normal,29% or less,3
+126,86,Female,<21 kg/m2,1.55,Yes,Barcelona,1,3,3,0,Yes,Non,Yes,High,19,Higher,Stage2,0.93,Purlent,29% or less,3
+217,60,Male,25≥ BMI <30,1.65,Yes,Barcelona,3,4,2,52,Non,Non,Non,High,23,Higher,Crisis,0.9,Purlent,29% or less,3
+214,54,Male,25≥ BMI <30,1.7,Non,Barcelona,2,3,2,26,Non,Non,Non,High,21,Higher,Stage2,0.94,Purlent,29% or less,3
+193,85,Male,30 ≥BMI <35,1.59,Yes,Barcelona,3,4,1,31,Yes,Yes,Non,High,22,Higher,Stage2,0.89,Normal,30–49%,3
+18,81,Female,<21 kg/m2,1.66,Yes,Barcelona,4,3,1,56,Yes,Non,Yes,High ,21,Higher,Stage 2,0.93,Normal,30–49%,3
+193,81,Male,25≥ BMI <30,1.58,Yes,Barcelona,3,4,1,32,Yes,Yes,Non,High,22,Higher,Stage2,0.9,Normal,30–49%,3
+29,67,Female,21<BMI<25 ,1.73,Non,Barcelona,2,3,2,30,Non,Non,Non,High ,21,Higher,Crisis ,0.93,Purulent,30–49%,3
+220,61,Female,25≥ BMI <30,1.62,Non,Barcelona,3,4,2,40,Non,Non,Non,High,22,Higher,Stage2,0.9,Purlent,29% or less,3
+152,55,Male,21<BMI<25 ,1.81,Non,Barcelona,1,4,1,37,Yes,Yes,Non,High,21,Higher,Stage2,0.93,Purlent,30–49%,4
+199,86,Male,30 ≥BMI <35,1.74,Yes,Barcelona,2,3,2,6,Yes,Non,Yes,High,21,Higher,Crisis,0.93,Normal,29% or less,4
+145,61,Male,21<BMI<25 ,1.84,Non,Barcelona,1,4,1,33,Yes,Yes,Non,High,21,Higher,Stage2,0.93,Purlent,29% or less,4
+5,60,Male,30 ≥BMI <35 ,1.74,Yes,Barcelona,3,4,1,50,Non,Yes,Non,High,24,Higher,Crisis,0.89,Purulent,29% or less,4
+155,58,Male,21<BMI<25 ,1.67,Non,Barcelona,2,4,1,39,Non,Yes,Non,High,22,Higher,Stage2,0.93,Purlent,30–49%,4
+102,58,Male,21<BMI<25 ,1.73,Non,Barcelona,1,4,1,55,Non,Non,Non,High,21,Higher,Crisis  ,0.89,Purlent,29% or less,4
+199,76,Male,21<BMI<25 ,1.74,Non,Barcelona,1,3,2,29,Yes,Non,Non,High,21,Higher,Stage2,0.92,Normal,29% or less,4
+25,57,Male,30 ≥BMI <35 ,1.7,Yes,Barcelona,1,3,1,50,Non,Non,Non,High,21,Higher,Crisis ,0.95,Purulent,29% or less,4
+144,61,Male,21<BMI<25 ,1.84,Non,Barcelona,1,4,1,33,Yes,Yes,Non,High,21,Higher,Stage2,0.93,Purlent,30–49%,4
+160,65,Male,25≥ BMI <30,1.56,Non,Barcelona,3,3,1,42,Yes,Non,Non,High,21,Higher,Stage2,0.92,Purlent,30–49%,4
+122,60,Male,21<BMI<25 ,1.67,Non,Barcelona,1,4,1,52,Non,Non,Non,High,21,Higher,Crisis  ,0.89,Purlent,29% or less,4
+196,83,Male,25≥ BMI <30,1.83,Non,Barcelona,1,3,2,18,Yes,Non,Yes,High,21,Higher,Crisis,0.92,Normal,30–49%,4
+160,83,Female,30 ≥BMI <35,1.61,Yes,Barcelona,3,4,3,0,Yes,Non,Non,High,22,Higher,Crisis,0.91,Purlent,29% or less,4
+157,76,Male,21<BMI<25 ,1.57,Yes,Barcelona,1,4,1,55,Yes,Yes,Non,High,23,Higher,Stage2,0.89,Purlent,29% or less,4
+151,59,Male,21<BMI<25 ,1.7,Non,Barcelona,1,4,1,41,Non,Yes,Non,High,21,Higher,Stage2,0.91,Purlent,30–49%,4
+162,54,Male,21<BMI<25 ,1.65,Non,Barcelona,1,3,1,36,Yes,Yes,Non,High,22,Higher,Stage2,0.93,Purlent,30–49%,4
+186,60,Male,<21 kg/m2,1.67,Non,Barcelona,1,4,1,43,Yes,Yes,Non,High,22,Higher,Stage2,0.88,Normal,30–49%,4
+164,72,Female,30 ≥BMI <35,1.75,Yes,Barcelona,2,4,2,9,Yes,Non,Yes,High,22,Higher,Crisis,0.91,Purlent,29% or less,4
+188,82,Male,30 ≥BMI <35,1.77,Non,Barcelona,2,3,2,20,Yes,Non,Yes,High,22,Higher,Crisis,0.91,Normal,29% or less,4
+84,80,Male,25≥ BMI <30,1.65,Non,Barcelona,3,4,1,53,Non,Non,Non,High,22,Higher,Crisis  ,0.88,Purlent,29% or less,4
+16,56,Male,30 ≥BMI <35 ,1.73,Yes,Barcelona,2,3,1,54,Non,Non,Non,High,22,Higher,Crisis ,0.93,Purulent,29% or less,4
+166,84,Female,30 ≥BMI <35,1.59,Yes,Barcelona,4,4,3,0,Yes,Non,Non,High,22,Higher,Crisis,0.9,Purlent,29% or less,4
+169,76,Female,30 ≥BMI <35,1.83,Non,Barcelona,2,4,2,7,Yes,Non,Yes,High,22,Higher,Crisis,0.91,Purlent,29% or less,4
+45,69,Male,30 ≥BMI <35 ,1.7,Yes,Barcelona,1,3,1,63,Non,Non,Non,High,21,Higher,Crisis  ,0.93,Purlent,29% or less,4
+156,76,Male,<21 kg/m2,1.76,Yes,Barcelona,2,4,2,8,Yes,Non,Yes,High,22,Higher,Crisis,0.91,Purlent,29% or less,4
+216,83,Male,25≥ BMI <30,1.66,Yes,Barcelona,3,3,3,0,Yes,Non,Yes,High,20,Higher,Stage2,0.94,Normal,29% or less,4
+205,65,Male,21<BMI<25 ,1.62,Non,Barcelona,1,4,2,41,Yes,Non,Non,High,22,Higher,Stage2,0.91,Normal,30–49%,4
+25,60,Male,30 ≥BMI <35 ,1.78,Yes,Barcelona,1,3,1,44,Non,Non,Non,High,21,Higher,Crisis ,0.93,Purulent,29% or less,4
+175,83,Male,21<BMI<25 ,1.67,Non,Barcelona,1,4,1,58,Non,Non,Non,High,22,Higher,Crisis,0.88,Purlent,29% or less,4
+217,79,Male,25≥ BMI <30,1.71,Non,Barcelona,2,4,3,3,Yes,Non,Yes,High,21,Higher,Stage1,0.93,Normal,30–49%,4
+84,73,Male,≥35 kg/m2,1.72,Yes,Barcelona,1,4,1,67,Non,Non,Non,High,22,Higher,Crisis  ,0.89,Purlent,29% or less,4
+27,59,Male,30 ≥BMI <35 ,1.73,Yes,Barcelona,1,3,1,51,Non,Non,Non,High,21,Higher,Crisis ,0.94,Purulent,29% or less,4
+133,87,Female,30 ≥BMI <35,1.74,Yes,Barcelona,2,4,2,23,Yes,Non,Non,High,21,Higher,Crisis,0.93,Purlent,29% or less,4
+85,74,Male,30 ≥BMI <35 ,1.65,Yes,Barcelona,3,4,1,50,Non,Non,Non,High,22,Higher,Crisis  ,0.88,Purlent,29% or less,4
+73,78,Male,≥35 kg/m2,1.7,Yes,Barcelona,1,4,1,60,Non,Non,Non,High,21,Higher,Crisis  ,0.9,Purlent,29% or less,4
+164,68,Male,21<BMI<25 ,1.56,Non,Barcelona,3,3,1,44,Non,Yes,Non,High,21,Higher,Stage2,0.92,Normal,30–49%,4
+187,59,Male,25≥ BMI <30,1.54,Non,Barcelona,2,3,1,38,Yes,Non,Non,High,21,Higher,Stage2,0.91,Normal,29% or less,4
+3,57,Male,30 ≥BMI <35 ,1.77,Yes,Barcelona,3,4,1,56,Non,Yes,Non,High,24,Higher,Crisis ,0.89,Purulent,29% or less,4
+188,82,Male,21<BMI<25 ,1.72,Non,Barcelona,1,4,1,55,Yes,Non,Non,High,22,Higher,Stage2,0.88,Normal,30–49%,4
+196,74,Male,25≥ BMI <30,1.67,Non,Barcelona,1,4,2,49,Yes,Non,Non,High,22,Higher,Stage2,0.9,Normal,29% or less,4
+185,50,Male,<21 kg/m2,1.83,Non,Barcelona,2,3,1,40,Non,Yes,Non,High,21,Higher,Stage2,0.93,Purlent,29% or less,4
+198,72,Male,21<BMI<25 ,1.66,Non,Barcelona,1,4,2,47,Yes,Non,Non,High,22,Higher,Stage2,0.9,Normal,29% or less,4
+70,84,Male,25≥ BMI <30,1.68,Non,Barcelona,2,4,1,56,Non,Non,Non,High,22,Higher,Crisis  ,0.89,Purlent,29% or less,4
+160,66,Male,21<BMI<25 ,1.56,Non,Barcelona,3,3,1,42,Non,Yes,Non,High,21,Higher,Stage2,0.92,Purlent,29% or less,4
+90,75,Male,30 ≥BMI <35 ,1.64,Non,Barcelona,2,4,1,54,Non,Non,Non,High,22,Higher,Crisis  ,0.88,Purlent,29% or less,4
+94,67,Male,25≥ BMI <30,1.67,Yes,Barcelona,2,4,1,51,Non,Non,Non,High,22,Higher,Crisis  ,0.88,Purlent,29% or less,4
+165,67,Female,30 ≥BMI <35,1.68,Yes,Barcelona,2,4,2,6,Yes,Non,Yes,High,22,Higher,Crisis,0.91,Purlent,29% or less,4
+73,86,Male,30 ≥BMI <35 ,1.67,Non,Barcelona,2,4,1,56,Non,Non,Non,High,22,Higher,Crisis  ,0.89,Purlent,29% or less,4
+170,54,Female,30 ≥BMI <35,1.52,Yes,Barcelona,1,3,1,34,Yes,Non,Yes,High,22,Higher,Crisis,0.93,Purlent,29% or less,4
+25,62,Male,30 ≥BMI <35 ,1.87,Yes,Barcelona,1,4,1,39,Non,Non,Non,High,22,Higher,Crisis ,0.91,Purulent,29% or less,4
+90,68,Male,21<BMI<25 ,1.73,Non,Barcelona,1,4,1,64,Non,Non,Non,High,22,Higher,Crisis  ,0.89,Purlent,29% or less,4
+184,59,Male,21<BMI<25 ,1.64,Non,Barcelona,1,4,1,41,Non,Yes,Non,High,22,Higher,Stage2,0.89,Normal,30–49%,4
+27,65,Female,30 ≥BMI <35,1.89,Yes,Barcelona,2,4,1,42,Non,Yes,Non,High,22,Higher,Crisis,0.9,Purulent,29% or less,4
+167,60,Female,30 ≥BMI <35,1.55,Yes,Barcelona,1,3,3,0,Yes,Non,Yes,High,22,Higher,Crisis,0.92,Purlent,29% or less,4
+133,87,Female,30 ≥BMI <35,1.74,Yes,Barcelona,2,4,2,23,Yes,Non,Non,High,21,Higher,Crisis,0.93,Purlent,30–49%,4
+86,71,Male,≥35 kg/m2,1.72,Yes,Barcelona,1,4,1,66,Non,Non,Non,High,22,Higher,Crisis  ,0.89,Purlent,29% or less,4
+23,73,Male,30 ≥BMI <35 ,1.72,Yes,Barcelona,3,4,1,35,Non,Yes,Non,High,22,Higher,Crisis ,0.88,Purulent,29% or less,4
+9,68,Female,30 ≥BMI <35 ,1.8,Yes,Barcelona,3,4,1,43,Non,Yes,Non,High,22,Higher,Crisis ,0.89,Purulent,29% or less,4
+164,61,Female,30 ≥BMI <35,1.55,Yes,Barcelona,1,3,3,0,Yes,Non,Non,High,22,Higher,Crisis,0.92,Purlent,29% or less,4
+83,81,Male,30 ≥BMI <35 ,1.65,Non,Barcelona,3,4,1,53,Non,Non,Non,High,23,Higher,Crisis  ,0.88,Purlent,29% or less,4
+149,78,Male,<21 kg/m2,1.73,Yes,Barcelona,1,4,3,5,Yes,Non,Yes,High,23,Higher,Crisis,0.92,Purlent,29% or less,4
+124,79,Male,21<BMI<25 ,1.79,Non,Barcelona,2,3,2,10,Yes,Non,Non,High,18,Higher,Stage2,0.95,Purlent,30–49%,4
+144,63,Male,21<BMI<25 ,1.81,Non,Barcelona,1,4,1,33,Yes,Yes,Non,High,21,Higher,Stage2,0.93,Purlent,30–49%,4
+157,61,Male,21<BMI<25 ,1.62,Non,Barcelona,2,4,1,41,Yes,Yes,Non,High,22,Higher,Stage2,0.93,Purlent,30–49%,4
+190,60,Male,25≥ BMI <30,1.56,Non,Barcelona,2,3,1,38,Yes,Non,Non,High,21,Higher,Stage2,0.91,Normal,29% or less,4
+217,86,Male,30 ≥BMI <35,1.66,Yes,Barcelona,3,4,3,4,Yes,Non,Yes,High,21,Higher,Stage2,0.9,Normal,30–49%,4
+177,56,Male,21<BMI<25 ,1.52,Non,Barcelona,2,3,1,36,Non,Yes,Non,High,21,Higher,Stage2,0.91,Normal,30–49%,4
+10,75,Female,30 ≥BMI <35 ,1.7,Yes,Barcelona,3,4,1,27,Non,Yes,Non,High,22,Higher,Crisis ,0.88,Purulent,29% or less,4
+167,57,Male,<21 kg/m2,1.74,Non,Barcelona,3,4,1,43,Non,Yes,Non,High,22,Higher,Stage2,0.93,Purlent,29% or less,4
